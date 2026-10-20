@@ -1,8 +1,8 @@
 class Zao < Formula
   desc "Zsh without the config"
   homepage "https://github.com/drewradcliff/zao"
-  url "https://github.com/drewradcliff/zao/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "2f0dbecdf10754f875e807fdc9e864f1f4dba299fad59135d882d7bafecdab8a"
+  url "https://github.com/drewradcliff/zao/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "94ff7b89b6d2da4a8a28251abc5f732b769c9c921dfa64a79e4ffa846dab22d2"
   license "MIT"
 
   depends_on "fzf"
