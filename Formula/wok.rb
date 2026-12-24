@@ -1,8 +1,8 @@
 class Wok < Formula
   desc "Neovim without the config"
   homepage "https://github.com/drewradcliff/wok"
-  url "https://github.com/drewradcliff/wok/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "b6b56289d881d9ef5654059896e421051cce8ff5566fef9ed307957b38359e4c"
+  url "https://github.com/drewradcliff/wok/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "aea83e17f492d61ec784ebcaaef0f59712de6e2b7ea9f5223d09d890a6b7e026"
   license "MIT"
 
   depends_on "fd"
